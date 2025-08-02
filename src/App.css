@@ -1,0 +1,22 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+body {
+  font-family: 'Jost', sans-serif;
+  background-color: #ecccbd;  
+  color: #1e1e1e;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+h1, h2, h3 {
+  color: #1e1e1e;
+}
+

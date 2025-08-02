@@ -1,0 +1,1 @@
+declare module '*.css'; // TypeScript declaration for CSS imports
