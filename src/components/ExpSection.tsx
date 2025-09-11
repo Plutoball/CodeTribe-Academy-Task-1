@@ -10,17 +10,17 @@ const ExploreSection: React.FC = () => {
                 <div className="item">
                     <img src="/assets/coffee1.svg" alt="Coffee 1" />
                     <h3>Coffee Mocha</h3>
-                    <a href="#">View More</a>
+                    <a href="menu">View More</a>
                 </div>
                 <div className="item">
                     <img src="/assets/coffee2.svg" alt="Coffee 2" />
                     <h3>Expresso Americano</h3>
-                    <a href="#">View More</a>
+                    <a href="menu">View More</a>
                 </div>
                 <div className="item">
                     <img src="/assets/coffee3.svg" alt="Coffee 3" />
                     <h3>Cappuccino</h3>
-                    <a href="#">View More</a>
+                    <a href="menu">View More</a>
                 </div>
             </div>
         </section>

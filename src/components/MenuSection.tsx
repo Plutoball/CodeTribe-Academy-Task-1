@@ -1,4 +1,6 @@
 //Menu section component - displays a list of menu items with images and descriptions. Assimilates HTML5
+// Can use mapping over an array of menu items for scalability and maintainability.
+
 import React from 'react';
 
 const MenuSection: React.FC = () => {

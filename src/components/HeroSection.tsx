@@ -8,11 +8,11 @@ const HeroSection: React.FC = () => {
       <div className="hero-content">
         <h1>Freshly Roasted</h1>
         <p>Coffee</p>
-        <button>Order Now</button>
+        <button aria-label='Order freshly roasted coffee'>Order Now</button>
       </div>
 
       <div className="hero-image">
-        <img src="/assets/hero-coffee.png" alt="Freshly Roasted Coffee" />
+        <img src="assets/hero-coffee.png" alt="Freshly Roasted Coffee" />
       </div>
 
     </section>
