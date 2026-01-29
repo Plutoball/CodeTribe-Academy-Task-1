@@ -1,9 +1,11 @@
 // Responsive nav bar component - assimilates HTML5
 
 import { useState } from 'react';
-//import './Navbar.css'; // local CSS file for styling
+import styles from './Navbar.module.css'; // local CSS file for styling
+import logo from '../assets/logotype.svg';
 
-//declare module '*.css'; // TypeScript declaration for SVG imports
+
+declare module '*.css'; // TypeScript declaration for SVG imports
 
 function Navbar() {
     const [showSearch, setShowSearch] = useState(false); // React hook to manage search visibility
@@ -11,21 +13,21 @@ function Navbar() {
     const [searchQuery, setSearchQuery] = useState('');// React hook to manage search input
 
     return (
-        <header className="navbar">
-            <div className="logo">
-                <img src="/assets/logotype.svg" alt="Coffelux Logo" />
+        <header className={styles.navbar}>
+            <div className={styles.logo}>
+                <img src={logo} alt="Coffelux Logo" />
             </div>
 
-            <nav className="nav-links">
+            <nav className={styles.navlinks}>
                 <a href="#">Home</a>
                 <a href="#">Menu</a>
                 <a href="#">Blog</a>
                 <a href="#">Contact</a>
             </nav>
 
-            <div className="search-area">
+            <div className={styles.searchArea}>
                 <button
-                    className="search-icon"
+                    className={styles.searchIcon}   
                     onClick={() => setShowSearch(prev => !prev)}
                 >
                     <img src="/assets/search-icon.svg" alt="Search" />

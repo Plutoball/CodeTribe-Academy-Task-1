@@ -1,18 +1,16 @@
 //Responsive Hero Section Component - Assimilates HTML5
 import React from 'react';
-//import './HeroSection.css'; // local CSS file for styling
+import styles from './HeroSection.module.css'; // local CSS file for styling
+import heroImage from '../assets/Hero-section-image.svg';
+
 const HeroSection: React.FC = () => {
   return (
-    <section className="hero">
+    <section className={styles.hero} style={{ backgroundImage: `url(${heroImage})` }}>
 
-      <div className="hero-content">
+      <div className={styles.heroContent}>
         <h1>Freshly Roasted</h1>
         <p>Coffee</p>
         <button aria-label='Order freshly roasted coffee'>Order Now</button>
-      </div>
-
-      <div className="hero-image">
-        <img src="assets/hero-coffee.png" alt="Freshly Roasted Coffee" />
       </div>
 
     </section>

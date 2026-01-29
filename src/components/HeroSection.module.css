@@ -1,0 +1,35 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; /* full viewport height */
+  background: url('/assets/Hero-section-image.svg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.heroContent {
+  background: rgba(0, 0, 0, 0.4); /* overlay for readability */
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.heroContent h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.heroContent p {
+  font-size: 1.5rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.heroContent button {
+  background-color: #6f4e37;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
